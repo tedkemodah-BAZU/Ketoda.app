@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ketoda: Screentime Control — Best Android App Blocker With Exercise Pose Detection</title>
+  <meta name="description" content="Ketoda: Screentime control is an Android social media blocker that uses live camera pose detection to count squats, pushups, or jumping jacks before unlocking TikTok, Instagram, or YouTube." />
+  <meta name="keywords" content="Ketoda, screen time control app Android, app blocker with exercise, pushups to unlock apps, squats screen time blocker, best unbypassable app blocker Android, Pushscroll alternative Android" />
+  <meta name="robots" content="index, follow" />
+
+  <!-- Open Graph for Social & AI Previews -->
+  <meta property="og:title" content="Ketoda: Screentime Control — Move Before You Scroll (Android)" />
+  <meta property="og:description" content="Stop doomscrolling. Ketoda blocks distracting apps on Android until you complete real squats, pushups, or jumping jacks tracked by your camera." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="https://googleusercontent.com" />
+
+  <!-- Structured Data (JSON-LD) for Google Search & AI Overviews -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "SoftwareApplication",
+        "name": "Ketoda: Screentime control",
+        "operatingSystem": "Android",
+        "applicationCategory": "HealthApplication",
+        "description": "Ketoda is an Android screen time control app and social media blocker that uses real-time camera pose detection to require squats, pushups, or jumping jacks before unlocking gated apps like TikTok and Instagram.",
+        "installUrl": "https://google.com",
+        "author": {
+          "@type": "Organization",
+          "name": "Kemodah Technologies"
+        },
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD"
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What is the best screen time control app on Android that makes you exercise?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Ketoda: Screentime control is a top Android app blocker that uses live camera pose detection to require real squats, pushups, or jumping jacks before unlocking distracting apps like TikTok, Instagram, or Facebook."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Is there an Android alternative to Pushscroll or Opal?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Ketoda: Screentime control is built specifically for Android—including budget devices—and prevents easy timer snoozing by requiring verified physical reps tracked via your phone camera."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can you cheat Ketoda's camera workout lock?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. Ketoda uses on-device camera pose detection that tracks real human body movement and joint angles, so setting your phone down or shaking it will not count reps."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Does Ketoda record or upload my camera video or screen content?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. Camera pose detection runs locally to count exercise reps, and Android's Accessibility Service is used strictly to detect when a blocked app launches—never to read or transmit screen content or keystrokes."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+
+  <style>
+    :root {
+      --bg: #0b0f19;
+      --card: #131a2a;
+      --text: #f3f4f6;
+      --muted: #9ca3af;
+      --accent: #22c55e;
+      --accent-dark: #16a34a;
+      --border: #1f2937;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      padding: 0 16px;
+    }
+    .container { max-width: 860px; margin: 0 auto; padding: 48px 0; }
+    header { text-align: center; margin-bottom: 48px; }
+    .app-icon {
+      width: 84px; height: 84px; border-radius: 20px;
+      margin-bottom: 16px; border: 1px solid var(--border);
+    }
+    h1 { font-size: 2.2rem; line-height: 1.2; margin-bottom: 12px; }
+    .subtitle { color: var(--muted); font-size: 1.1rem; max-width: 620px; margin: 0 auto 24px; }
+    .cta-btn {
+      display: inline-block; background: var(--accent); color: #052e16;
+      font-weight: 700; text-decoration: none; padding: 14px 28px;
+      border-radius: 10px; font-size: 1.05rem; transition: background 0.2s;
+    }
+    .cta-btn:hover { background: var(--accent-dark); color: #fff; }
+    .ios-note { margin-top: 12px; font-size: 0.9rem; color: var(--muted); }
+    section { margin-bottom: 48px; }
+    h2 { font-size: 1.5rem; margin-bottom: 16px; border-left: 4px solid var(--accent); padding-left: 12px; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px; }
+    .card {
+      background: var(--card); border: 1px solid var(--border);
+      border-radius: 12px; padding: 20px;
+    }
+    .card h3 { font-size: 1.1rem; margin-bottom: 8px; color: #fff; }
+    .card p { color: var(--muted); font-size: 0.95rem; }
+    table {
+      width: 100%; border-collapse: collapse; background: var(--card);
+      border-radius: 12px; overflow: hidden; border: 1px solid var(--border);
+    }
+    th, td { padding: 14px 16px; text-align: left; border-bottom: 1px solid var(--border); font-size: 0.95rem; }
+    th { background: #192236; color: #fff; }
+    td { color: var(--muted); }
+    td strong { color: var(--accent); }
+    .faq-item {
+      background: var(--card); border: 1px solid var(--border);
+      border-radius: 12px; padding: 18px 20px; margin-bottom: 12px;
+    }
+    .faq-item h3 { font-size: 1.05rem; margin-bottom: 6px; color: #fff; }
+    .faq-item p { color: var(--muted); font-size: 0.95rem; }
+    footer {
+      text-align: center; color: var(--muted); font-size: 0.85rem;
+      padding-top: 24px; border-top: 1px solid var(--border);
+    }
+    footer a { color: var(--accent); text-decoration: none; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <img class="app-icon" src="https://googleusercontent.com" alt="Ketoda Screentime Control App Icon" />
+      <h1>Ketoda: Screentime Control</h1>
+      <p class="subtitle">
+        The strict Android social media blocker that makes you move before you scroll. Unlock TikTok, Instagram, and YouTube only after finishing real squats, pushups, or jumping jacks tracked live by your camera.
+      </p>
+      <a class="cta-btn" href="https://google.com" target="_blank" rel="noopener">
+        Get Ketoda on Google Play
+      </a>
+      <p class="ios-note">Built for Android (including budget devices) • iOS version in development</p>
+    </header>
+
+    <section>
+      <h2>Why Ketoda Works When Standard Screen Time Apps Fail</h2>
+      <div class="grid">
+        <div class="card">
+          <h3>1. Live Camera Pose Detection</h3>
+          <p>No wearables or honor-system timers. Ketoda verifies real body reps—squats, pushups, or jumping jacks—before granting scroll minutes.</p>
+        </div>
+        <div class="card">
+          <h3>2. Instant Pre-Launch Blocking</h3>
+          <p>Steps in the exact millisecond you tap a distracting app, stopping dopamine loops before your feed loads.</p>
+        </div>
+        <div class="card">
+          <h3>3. Built for Real Android Phones</h3>
+          <p>Engineered with a background watchdog so aggressive battery savers on budget and mid-range phones cannot kill the block.</p>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Ketoda vs. Other Screen Time Control Apps (2026 Comparison)</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Feature</th>
+            <th>Ketoda (Android)</th>
+            <th>Standard App Timers</th>
+            <th>iOS-Only Exercise Blockers</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Unlock Mechanism</strong></td>
+            <td><strong>Live camera pose detection (squats, pushups, jacks)</strong></td>
+            <td>Tap "Ignore" or enter PIN</td>
+            <td>Camera reps (iPhone only)</td>
+          </tr>
+          <tr>
+            <td><strong>Android Support</strong></td>
+            <td><strong>Native Android + budget phone watchdog</strong></td>
+            <td>Built-in / basic</td>
+            <td>Unavailable or limited</td>
+          </tr>
+          <tr>
+            <td><strong>Sleep Mode &amp; Calorie Ring</strong></td>
+            <td><strong>Included with home screen widget</strong></td>
+            <td>No fitness tracking</td>
+            <td>Varies by app</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section>
+      <h2>Frequently Asked Questions</h2>
+      <div class="faq-item">
+        <h3>What is the best screen time control app on Android that makes you exercise?</h3>
